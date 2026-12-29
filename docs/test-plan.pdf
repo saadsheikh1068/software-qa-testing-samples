@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1326 >>
+stream
+BT /F1 20 Tf 56 780 Td (Test Plan — ShopNest Web App \(Sample\)) Tj ET
+0.79 0.64 0.15 rg 56 762 483 3 re f 0 0 0 rg
+BT /F1 10.5 Tf 56 730 Td (Fictional web app created for this demonstration. No client system was tested.) Tj ET
+BT /F1 13 Tf 56 695 Td (1. Objective) Tj ET
+BT /F1 10.5 Tf 56 673 Td (Verify that shoppers can browse, buy and manage orders reliably before release, and give the) Tj ET
+BT /F1 10.5 Tf 56 658 Td (team a clear, honest picture of release risk.) Tj ET
+BT /F1 13 Tf 56 623 Td (2. Scope) Tj ET
+BT /F1 10.5 Tf 56 601 Td (In scope: login and account, catalogue browsing/filter/sort, search, cart, checkout with) Tj ET
+BT /F1 10.5 Tf 56 586 Td (test payments, order history, mobile layouts \(360px and up\).) Tj ET
+BT /F1 10.5 Tf 56 571 Td (Out of scope: payment gateway internals, load/performance testing, native mobile apps,) Tj ET
+BT /F1 10.5 Tf 56 556 Td (third-party fulfilment systems.) Tj ET
+BT /F1 13 Tf 56 521 Td (3. Test types) Tj ET
+BT /F1 10.5 Tf 56 499 Td (Functional manual testing from written cases, exploratory sessions around checkout and) Tj ET
+BT /F1 10.5 Tf 56 484 Td (account, regression on each release build, 15-minute smoke suite before any demo or deploy.) Tj ET
+BT /F1 9 Tf 56 36 Td (Test Plan - ShopNest \(Sample\)  |  Sample / concept - fictional data  |  Page 1 of 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1386 >>
+stream
+BT /F1 20 Tf 56 780 Td (Environments, Entry and Exit) Tj ET
+0.79 0.64 0.15 rg 56 762 483 3 re f 0 0 0 rg
+BT /F1 13 Tf 56 720 Td (4. Environments) Tj ET
+BT /F1 10.5 Tf 56 698 Td (Desktop: Chrome and Edge \(current versions\). Mobile: Android Chrome, iOS Safari. Test build) Tj ET
+BT /F1 10.5 Tf 56 683 Td (number and test-data version recorded on every run.) Tj ET
+BT /F1 13 Tf 56 648 Td (5. Entry criteria) Tj ET
+BT /F1 10.5 Tf 56 626 Td (- Build deployed to staging with release notes.) Tj ET
+BT /F1 10.5 Tf 56 611 Td (- Test accounts and test payment cards available.) Tj ET
+BT /F1 10.5 Tf 56 596 Td (- Known-issue list shared by developers.) Tj ET
+BT /F1 13 Tf 56 561 Td (6. Exit criteria) Tj ET
+BT /F1 10.5 Tf 56 539 Td (- All Critical and High cases executed; smoke suite green.) Tj ET
+BT /F1 10.5 Tf 56 524 Td (- No open Critical bugs; open High bugs have an agreed workaround or fix date.) Tj ET
+BT /F1 10.5 Tf 56 509 Td (- Summary report issued with pass/fail counts and uncovered areas stated.) Tj ET
+BT /F1 13 Tf 56 474 Td (7. Risks) Tj ET
+BT /F1 10.5 Tf 56 452 Td (Checkout and account areas carry revenue and trust risk, so they get the deepest coverage;) Tj ET
+BT /F1 10.5 Tf 56 437 Td (cosmetic areas get lighter passes, stated openly in the summary.) Tj ET
+BT /F1 9 Tf 56 36 Td (Test Plan - ShopNest \(Sample\)  |  Sample / concept - fictional data  |  Page 2 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1099 >>
+stream
+BT /F1 20 Tf 56 780 Td (Deliverables and Cadence) Tj ET
+0.79 0.64 0.15 rg 56 762 483 3 re f 0 0 0 rg
+BT /F1 13 Tf 56 720 Td (8. Deliverables) Tj ET
+BT /F1 10.5 Tf 56 698 Td (- This test plan; test-case workbook with priority and status.) Tj ET
+BT /F1 10.5 Tf 56 683 Td (- Bug reports with severity, steps to reproduce, expected vs actual, evidence.) Tj ET
+BT /F1 10.5 Tf 56 668 Td (- Smoke and regression checklists; summary report per release.) Tj ET
+BT /F1 13 Tf 56 633 Td (9. Cadence) Tj ET
+BT /F1 10.5 Tf 56 611 Td (Smoke on every staging deploy; full regression before release; fixed bugs verified on the) Tj ET
+BT /F1 10.5 Tf 56 596 Td (next build plus neighbouring cases re-run.) Tj ET
+BT /F1 13 Tf 56 561 Td (10. Honest scope) Tj ET
+BT /F1 10.5 Tf 56 539 Td (This is manual QA. Basic checks only beyond that: no automation framework is claimed in this) Tj ET
+BT /F1 10.5 Tf 56 524 Td (sample. If a project needs automated suites, that is scoped separately and honestly.) Tj ET
+BT /F1 9 Tf 56 36 Td (Test Plan - ShopNest \(Sample\)  |  Sample / concept - fictional data  |  Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000001701 00000 n 
+0000001827 00000 n 
+0000003265 00000 n 
+0000003391 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+4542
+%%EOF
